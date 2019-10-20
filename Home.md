@@ -15,9 +15,11 @@ using UnityEngine;
  */
 public class ClaseEjemplo : MonoBehavior {
    // Constantes
+   /// <value>Representa a una constante.</value>
    public static CONSTANTE;
 
    // Atributos
+   /// <value>Representa a un atributo.</value>
    private string atributo;
 
    // Métodos
