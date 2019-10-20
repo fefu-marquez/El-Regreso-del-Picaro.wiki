@@ -24,7 +24,7 @@ public class ClaseEjemplo : MonoBehavior {
 
    public string Atributo { get => atributo; set atributo = value }
 
-   public string metodo (string parámetro) 
+   public string método (string parámetro) 
    {
       return parámetro;
    }
