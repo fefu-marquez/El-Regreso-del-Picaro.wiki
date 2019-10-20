@@ -14,7 +14,7 @@ public class ClaseEjemplo : MonoBehavior {
    public static CONSTANTE;
 
    // Atributos
-   private string atributo;``
+   private string atributo;
 
    // Métodos
    public ClaseEjemplo (string atributo) 
@@ -24,7 +24,7 @@ public class ClaseEjemplo : MonoBehavior {
 
    public string Atributo { get => atributo; set atributo = value }
 
-   public string método (string parámetro) 
+   public string metodo (string parámetro) 
    {
       return parámetro;
    }
