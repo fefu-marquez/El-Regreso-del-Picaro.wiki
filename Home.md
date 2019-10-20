@@ -10,8 +10,12 @@ using System.Collections.Generic;
 using UnityEngine;
 
 /**
- * <summary>Esta clase es un ejemplo.</summary>
- * <remarks>Los atributos y operaciones son ejemplos.</remarks>
+ * <summary>
+ * Esta clase es un ejemplo.
+ * </summary>
+ * <remarks>
+ * Los atributos y operaciones son ejemplos.
+ * </remarks>
  */
 public class ClaseEjemplo : MonoBehavior {
    // Constantes
@@ -31,7 +35,12 @@ public class ClaseEjemplo : MonoBehavior {
    public string Atributo { get => atributo; set atributo = value }
    
    /**
-    * <summary> Este método devuelve una cadena que ingresa como parámetro. </summary>
+    * <summary>
+    * Este método devuelve una cadena que ingresa como parámetro. 
+    * </summary>
+    * <remarks>
+    * Esta parte es opcional en los métodos.
+    * </remarks>
     * <param name="parámetro">La cadena que se quiere devolver.</param>
     * <returns>Una cadena.</returns>
     */
