@@ -4,7 +4,7 @@ Welcome to the El-Regreso-del-Picaro wiki!
 
 Todas las clases se estructuran como sigue:
 
-```
+```csharp
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
