@@ -65,7 +65,7 @@ public class ClaseEjemplo : MonoBehavior {
 
 - **Imports y librerías**: Se importan todas las librerías necesarias para el funcionamiento. Por defecto, las de Unity.
 - **Clase**: Las clases van documentadas, con una breve descripción de su propósito general.
-- **Constantes**: En esta parte se definen las constantes que se utilizan en el código. Son públicas para que sean accesibles desde el editor de Unity. Por la misma razón, no se colocan como `static`, o `const`. Los nombres se escriben en mayúsculas separadas por "_".
+- **Constantes**: En esta parte se definen las constantes que se utilizan en el código. Son públicas para que sean accesibles desde el editor de Unity. Por la misma razón, no se colocan como `static`, o `const`. Los nombres se escriben en mayúsculas separadas por "_". Si hubiera enums asociados a la clase, se definen acá (nombre en CamelCase y valores con la notación de constantes).
 - **Atributos**: En esta parte se colocan todos los atributos de clase. Los mismos están definidos en la documentación del juego.
 - **Métodos**: Similar al anterior. En esta parte se colocan todos los métodos de clase. Los mismos están definidos en la documentación del juego. Los setters, los getters y el constructor son autogenerados con VisualStudio, y tienen el formato que se muestra en el ejemplo. Los métodos que no son getters, setters o el constructor se encuentrar documentados dentro del código.
 - **Ciclos y funciones de Unity**: Se colocan al final del código para que sean fáciles de encontrar.
