@@ -71,3 +71,5 @@ public class ClaseEjemplo : MonoBehavior {
 - **Ciclos y funciones de Unity**: Se colocan al final del código para que sean fáciles de encontrar.
 
 Se muestra la documentación genérica del código, para tenerla a mano durante el desarrollo.
+
+La etiqueta `remarks` se usa en cualquier momento cuando se considera necesario explayar alguna definición, o alguna cuestión relevante del diseño.
