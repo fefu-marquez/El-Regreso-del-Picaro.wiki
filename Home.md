@@ -74,8 +74,8 @@ Se muestra la documentación genérica del código, para tenerla a mano durante 
 
 La etiqueta `remarks` se usa en cualquier momento cuando se considera necesario explayar alguna definición, o alguna cuestión relevante del diseño.
 
-Para guardar algo en un archivo binario estoy usando un código que está guardado en la clase Persistencia, y las clases que se guardan tienen que tener lo siguiente:
-```
+Estoy guardando los datos en binario para que sean más difíciles de modificar por el usuario. Para guardar algo en un archivo binario estoy usando un código que está guardado en la clase Persistencia, y las clases que se guardan tienen que tener lo siguiente:
+``` csharp
 using System;
 using System.IO;
 using System.Runtime.Serialization;
