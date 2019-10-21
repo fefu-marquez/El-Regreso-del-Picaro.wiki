@@ -73,3 +73,17 @@ public class ClaseEjemplo : MonoBehavior {
 Se muestra la documentación genérica del código, para tenerla a mano durante el desarrollo.
 
 La etiqueta `remarks` se usa en cualquier momento cuando se considera necesario explayar alguna definición, o alguna cuestión relevante del diseño.
+
+Para guardar algo en un archivo binario estoy usando un código que está guardado en la clase Persistencia, y las clases que se guardan tienen que tener lo siguiente:
+```
+using System;
+using System.IO;
+using System.Runtime.Serialization;
+using System.Runtime.Serialization.Formatters.Binary;
+
+[Serializable()]
+public class Ejemplo
+{
+    ...
+}
+```
