@@ -87,3 +87,13 @@ public class Ejemplo
     ...
 }
 ```
+
+# Pautas del Testing
+
+Similar al código, se documentan todas las clases y métodos de la misma manera.
+
+Se prueba todo.
+
+Las clases y el script de pruebas se llaman `Test<NombreClase>`.
+
+Los test tienen el nombre `Test<NombreDelMétodo>`, o si es una prueba aparte tienen un nombre que los identifique adecuadamente.
