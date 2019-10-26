@@ -4,6 +4,16 @@ Welcome to the El-Regreso-del-Picaro wiki!
 
 Se decidió que los puntos de comida del personaje, así como las demás estadísticas no pueden ser nunca negativas. Esto es para poder presentarlo mejor al jugador. Queda feo que la pantalla de muerte te diga que el personaje tenía -15 de vida.
 
+## Configuración de teclas, y control de inputs
+
+No se va a usar (de momento) la función Input.GetAxis() porque controlar cuál fue la última entrada con múltiples teclas presionadas en el teclado es demasiado complejo. 
+
+Funciona mucho mejor controlar las teclas individualmente.
+
+Para mejorar la compatibilidad del código a diferentes medios de entrada se configuraron 4 botones virtuales nuevos que se pueden mapear a joysticks, y facilitan la reconfiguración de los controles.
+
+Eventualmente se planea añadir compatibilidad con los analógicos del joystick, pero de momento, se maneja con la cruceta.
+
 # Pautas de documentación del código
 
 Todas las clases se estructuran como sigue:
