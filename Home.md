@@ -1,5 +1,9 @@
 Welcome to the El-Regreso-del-Picaro wiki!
 
+# Decisiones del diseño
+
+Se decidió que los puntos de comida del personaje, así como las demás estadísticas no pueden ser nunca negativas. Esto es para poder presentarlo mejor al jugador. Queda feo que la pantalla de muerte te diga que el personaje tenía -15 de vida.
+
 # Pautas de documentación del código
 
 Todas las clases se estructuran como sigue:
