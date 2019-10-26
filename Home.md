@@ -6,7 +6,7 @@ Se decidió que los puntos de comida del personaje, así como las demás estadí
 
 ## Configuración de teclas, y control de inputs
 
-No se va a usar (de momento) la función Input.GetAxis() porque controlar cuál fue la última entrada con múltiples teclas presionadas en el teclado es demasiado complejo. 
+Para el control del movimiento del personaje, **no** se va a usar (de momento) la función Input.GetAxis() porque controlar cuál fue la última entrada con múltiples teclas presionadas en el teclado es demasiado complejo. 
 
 Funciona mucho mejor controlar las teclas individualmente.
 
